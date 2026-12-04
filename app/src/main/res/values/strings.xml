@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">قنوات رياضية</string>
+    <string name="search_hint">ابحث عن قناة…</string>
+    <string name="change_playlist">تغيير القائمة</string>
+    <string name="playlist_url">رابط قائمة M3U</string>
+    <string name="save">حفظ</string>
+    <string name="reset">الافتراضي</string>
+    <string name="load_failed">تعذر تحميل القائمة، تم عرض القنوات المضمنة</string>
+    <string name="play_failed">تعذر تشغيل هذه القناة</string>
+</resources>
